@@ -1,7 +1,7 @@
 # Tushar Dahiya
 
 Brooklyn, New York, United States<br>
-[Email](mailto:tushardzig@gmail.com) · [Website](https://tushar-6666.vercel.app/) · [GitHub](https://github.com/gpu004) · [LinkedIn](https://www.linkedin.com/in/dahiya-tushar/) · [X](https://x.com/gpu004) · [Resume PDF](basic/resume.pdf)
+[Email](mailto:tushardzig@gmail.com) · [Website](https://dahiya.pages.dev/) · [GitHub](https://github.com/gpu004) · [LinkedIn](https://www.linkedin.com/in/dahiya-tushar/) · [X](https://x.com/gpu004) · [Resume PDF](basic/resume.pdf)
 
 ## Experience
 
