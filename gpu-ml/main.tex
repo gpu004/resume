@@ -1,0 +1,81 @@
+\documentclass{../basic/resume}
+
+\usepackage[left=0.4in,top=0.35in,right=0.4in,bottom=0.3in]{geometry}
+
+\name{FNU Tushar}
+\address{\href{mailto:tushardzig@gmail.com}{tushardzig@gmail.com}}
+\address{\href{https://dahiya.pages.dev/}{Website} \\ \href{https://github.com/gpu004}{GitHub} \\ \href{https://www.linkedin.com/in/dahiya-tushar/}{LinkedIn} \\ \href{https://x.com/gpu004}{X}}
+\address{Brooklyn, New York, United States}
+
+\begin{document}
+
+\begin{rSection}{Experience}
+
+\textbf{Instructor and Grader, Advanced Database Systems}, New York University\hfill September 2026 - December 2026\\
+New York, NY
+\resumeItemListStart
+  \resumeItem{Taught graduate students to run and analyze time-series queries in AQuery and q/kdb+ and to reproduce database experiments with ReproZip.}
+  \resumeItem{Reviewed and graded graduate-level database assignments and projects on query performance, indexing strategies, transaction processing, and distributed system implementations.}
+\resumeItemListEnd
+
+\textbf{Software Developer}, Qdata, Sirius Holdings\hfill April 2025 - May 2026\\
+Abu Dhabi, UAE
+\resumeItemListStart
+  \resumeItem{Automated the deployment of 1,000+ concurrent AWS ECS workers using Terraform and connected them to on-premises servers over VPN, keeping restricted data on local infrastructure.}
+  \resumeItem{Optimized SHA-256 CNF generation and SAT solvers in C++11/17, and built distributed worker coordination using CORBA/\allowbreak OmniORB for parallel computation.}
+\resumeItemListEnd
+
+\textbf{Independent Software Consultant}, Confidential Fintech Client\hfill January 2026 - July 2026\\
+Abu Dhabi, UAE
+\resumeItemListStart
+  \resumeItem{Developed reinforcement-learning environments in Harbor for training and evaluating OpenAI and Anthropic models, including the task definitions, reward functions, and evaluation pipelines.}
+  \resumeItem{Built end-to-end marketplaces for a fintech platform for financializing and trading real-world assets.}
+\resumeItemListEnd
+
+\textbf{Backend and Data Engineer}, Zator\hfill December 2024 - March 2025
+\resumeItemListStart
+  \resumeItem{Developed data streaming pipelines in Go and Rust to ingest JSON and Protobuf data from APIs and Solana RPC.}
+  \resumeItem{Built Kafka streaming workflows with custom producers and consumers to filter and process data in real time.}
+\resumeItemListEnd
+
+\textbf{Young Research Fellow}, IIIT Hyderabad IHub\hfill July 2024 - November 2024
+\resumeItemListStart
+  \resumeItem{Researched and implemented on-device ML inference in React Native using a custom ML Kit wrapper, react-native-fast-tflite for TensorFlow Lite, and onnx-runtime-react-native for ONNX.}
+\resumeItemListEnd
+
+\end{rSection}
+
+\begin{rSection}{Projects}
+
+\textbf{\href{https://github.com/gpu004/napkin-math-gpu}{GPU Napkin Math}}
+\resumeItemListStart
+  \resumeItem{Built a Rust CLI for GPU roofline estimates and LLM prefill/decode analysis, modeling FLOPs, HBM traffic, KV-cache capacity, transfer latency, and multi-GPU memory fit.}
+  \resumeItem{Added GPU cost modeling with utilization, startup and idle time, billing increments, and dated cloud prices to compare workload cost and tokens per dollar.}
+  \resumeItem{Built Rust/CUDA microbenchmarks on Modal for A100, H100, B200, and B300; measured 1.42 PFLOP/s dense BF16 GEMM and 6.49 TB/s HBM copy bandwidth on B300, with correctness checks and separate vendor ceilings.}
+  \resumeItem{Compared four benchmark runs per GPU model and flagged every number that moved more than 15\% between runs.}
+\resumeItemListEnd
+
+\textbf{\href{https://github.com/gpu004/original_performance_takehome}{VLIW/SIMD Kernel Optimization}}
+\resumeItemListStart
+  \resumeItem{Optimized Anthropic's simulated tree-traversal kernel from 147,734 to 2,910 cycles, a 50.8x speedup, using eight SIMD streams, register-resident state, software pipelining, and fused multiply-add instructions.}
+  \resumeItem{Verified output correctness against the unchanged upstream frozen simulator and documented optimization steps and remaining gather-load bottlenecks.}
+\resumeItemListEnd
+
+\end{rSection}
+
+\begin{rSection}{Writing}
+
+\href{https://tushard.bearblog.dev/understanding-tma-loads-in-cute-dsl/}{Understanding TMA loads in CuTe DSL}\hfill October 2026
+
+\end{rSection}
+
+\begin{rSection}{Education}
+
+\textbf{Master of Science in Computer Science}, New York University\hfill September 2026 - May 2028
+
+\textbf{Bachelor of Engineering in Information Science and Engineering}\\
+National Institute of Engineering, Mysore\hfill January 2021 - August 2024
+
+\end{rSection}
+
+\end{document}

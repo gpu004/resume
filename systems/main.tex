@@ -1,0 +1,82 @@
+\documentclass{../basic/resume}
+
+\usepackage[left=0.4in,top=0.35in,right=0.4in,bottom=0.3in]{geometry}
+
+\name{FNU Tushar}
+\address{\href{mailto:tushardzig@gmail.com}{tushardzig@gmail.com}}
+\address{\href{https://dahiya.pages.dev/}{Website} \\ \href{https://github.com/gpu004}{GitHub} \\ \href{https://www.linkedin.com/in/dahiya-tushar/}{LinkedIn} \\ \href{https://x.com/gpu004}{X}}
+\address{Brooklyn, New York, United States}
+
+\begin{document}
+
+\begin{rSection}{Experience}
+
+\textbf{Instructor and Grader, Advanced Database Systems}, New York University\hfill September 2026 - December 2026\\
+New York, NY
+\resumeItemListStart
+  \resumeItem{Reviewed and graded graduate-level database assignments and projects on query performance, indexing strategies, transaction processing, and distributed system implementations.}
+  \resumeItem{Taught graduate students to run and analyze time-series queries in AQuery and q/kdb+ and to reproduce database experiments with ReproZip.}
+\resumeItemListEnd
+
+\textbf{Software Developer}, Qdata, Sirius Holdings\hfill April 2025 - May 2026\\
+Abu Dhabi, UAE
+\resumeItemListStart
+  \resumeItem{Automated the deployment of 1,000+ concurrent AWS ECS workers using Terraform and connected them to on-premises servers over VPN, keeping restricted data on local infrastructure.}
+  \resumeItem{Optimized SHA-256 CNF generation and SAT solvers in C++11/17, and built distributed worker coordination using CORBA/\allowbreak OmniORB for parallel computation.}
+\resumeItemListEnd
+
+\textbf{Independent Software Consultant}, Confidential Fintech Client\hfill January 2026 - July 2026\\
+Abu Dhabi, UAE
+\resumeItemListStart
+  \resumeItem{Built end-to-end marketplaces for a fintech platform for financializing and trading real-world assets.}
+\resumeItemListEnd
+
+\textbf{Backend and Data Engineer}, Zator\hfill December 2024 - March 2025
+\resumeItemListStart
+  \resumeItem{Developed data streaming pipelines in Go and Rust to ingest JSON and Protobuf data from APIs and Solana RPC.}
+  \resumeItem{Built Kafka streaming workflows with custom producers and consumers to filter and process data in real time.}
+\resumeItemListEnd
+
+\textbf{Young Research Fellow}, IIIT Hyderabad IHub\hfill July 2024 - November 2024
+\resumeItemListStart
+  \resumeItem{Built a real-time IoT system to collect sensor data with MQTT, Fastify, and SQLite and display machine learning results in interactive visualizations.}
+\resumeItemListEnd
+
+\end{rSection}
+
+\begin{rSection}{Projects}
+
+\textbf{\href{https://github.com/gpu004/openchaos}{openchaos}}
+\resumeItemListStart
+  \resumeItem{Built a Rust library that tests tokio services on a simulated network and disk, injecting crashes, network cuts, and message delays, then removing the faults a failure does not need.}
+  \resumeItem{Reproduced a known log-divergence bug in openraft 0.10.0-alpha.37 on a three-node cluster; across 40 searches, it took a median of 27 simulated runs to find.}
+\resumeItemListEnd
+
+\textbf{\href{https://github.com/gpu004/turbo}{turbo}}
+\resumeItemListStart
+  \resumeItem{Built a distributed job queue in TypeScript and Effect that stores each queue in Cloudflare R2, with one Durable Object broker per queue batching concurrent requests into conditional writes.}
+  \resumeItem{Implemented at-least-once execution with expiring leases, fencing tokens, and idempotent pushes, and model-checked the commit protocol in TLA+.}
+\resumeItemListEnd
+
+\textbf{\href{https://github.com/gpu004/6666}{OCaml Ledger State Machine}}
+\resumeItemListStart
+  \resumeItem{Rewrote TigerBeetle's ledger state machine in OCaml as an experiment, covering accounts, transfers, linked rollback, and queries, with equivalence scenarios and QCheck property tests.}
+\resumeItemListEnd
+
+\textbf{\href{https://github.com/gpu004/benchpress}{benchpress}}
+\resumeItemListStart
+  \resumeItem{Built a Python harness that times cloud sandboxes from launch to a checksum-verified result; a pilot on Tesser, Modal, and E2B verified all 84 workload commands.}
+\resumeItemListEnd
+
+\end{rSection}
+
+\begin{rSection}{Education}
+
+\textbf{Master of Science in Computer Science}, New York University\hfill September 2026 - May 2028
+
+\textbf{Bachelor of Engineering in Information Science and Engineering}\\
+National Institute of Engineering, Mysore\hfill January 2021 - August 2024
+
+\end{rSection}
+
+\end{document}
