@@ -27,8 +27,7 @@ Brooklyn, New York, United States<br>
 **Confidential Fintech Client**<br>
 *January 2026 - May 2026 · Abu Dhabi, UAE (Remote)*
 
-- Developed reinforcement-learning environments in Harbor for training and evaluating OpenAI and Anthropic models, including the task definitions, reward functions, and evaluation pipelines.
-- Built end-to-end marketplaces for a fintech platform for financializing and trading real-world assets.
+- Developed custom reinforcement-learning environments in Harbor, including task definitions, reward logic, and evaluation workflows for training and evaluating OpenAI and Anthropic models.
 
 ### Backend and Data Engineer
 
