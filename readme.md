@@ -25,7 +25,7 @@ Brooklyn, New York, United States<br>
 ### RL Environments (Contract)
 
 **Confidential Fintech Client**<br>
-*January 2026 - May 2026 · Abu Dhabi, UAE (Remote)*
+*January 2026 - May 2026 · Abu Dhabi, UAE*
 
 - Developed custom reinforcement-learning environments in Harbor, including task definitions, reward logic, and evaluation workflows for training and evaluating OpenAI and Anthropic models.
 
