@@ -5,27 +5,27 @@ Brooklyn, New York, United States<br>
 
 ## Experience
 
-### Instructor and Grader, Advanced Database Systems
+### Instructor (ReproZip and AQuery) and Grader, Advanced Database Systems
 
 **New York University**<br>
-*September 2026 - December 2026 · New York, NY*
+*September 2026 - Present · New York, NY*
 
 - Taught graduate students to run and analyze time-series queries in AQuery and q/kdb+ and to reproduce database experiments with ReproZip.
 - Reviewed and graded graduate-level database assignments and projects on query performance, indexing strategies, transaction processing, and distributed system implementations.
 
-### Software Developer
+### Quantitative Developer
 
-**Qdata, Sirius Holdings**<br>
-*April 2025 - May 2026 · Abu Dhabi, UAE*
+**Qdata, Sirius International Holding**<br>
+*April 2025 - June 2026 · Abu Dhabi, UAE*
 
 - Built and tested automated trading strategies for dozens of MetaTrader 5 accounts, with multi-leg position management, configurable execution rules, and dashboards for monitoring trades.
 - Automated the deployment of 1,000+ concurrent AWS ECS workers using Terraform and connected them to on-premises servers over VPN, keeping restricted data on local infrastructure.
 - Optimized SHA-256 CNF generation and SAT solvers in C++11/17, and built distributed worker coordination using CORBA/OmniORB for parallel computation.
 
-### Independent Software Consultant
+### RL Environments (Contract)
 
 **Confidential Fintech Client**<br>
-*January 2026 - July 2026 · Abu Dhabi, UAE*
+*January 2026 - May 2026 · Abu Dhabi, UAE (Remote)*
 
 - Developed reinforcement-learning environments in Harbor for training and evaluating OpenAI and Anthropic models, including the task definitions, reward functions, and evaluation pipelines.
 - Built end-to-end marketplaces for a fintech platform for financializing and trading real-world assets.
@@ -40,7 +40,7 @@ Brooklyn, New York, United States<br>
 
 ### Young Research Fellow
 
-**IIIT Hyderabad IHub**<br>
+**iHub-Data, IIIT Hyderabad**<br>
 *July 2024 - November 2024*
 
 - Built a real-time IoT system to collect sensor data with MQTT, Fastify, and SQLite and display machine learning results in interactive visualizations.
